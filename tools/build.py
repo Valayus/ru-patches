@@ -4,7 +4,7 @@
   - sitemap.xml и robots.txt.
 Запуск из папки сайта:  python tools/build.py
 """
-import html, json, os, re, shutil, sys
+import hashlib, html, json, os, re, shutil, sys
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -228,6 +228,9 @@ def main():
     t = open(ip, encoding="utf-8").read()
     t = re.sub(r"<!-- GAMES-INDEX -->.*?<!-- /GAMES-INDEX -->",
                lambda m: "<!-- GAMES-INDEX -->\n" + index_block(site, games) + "\n<!-- /GAMES-INDEX -->", t, flags=re.S)
+    # метка версии, чтобы браузер не держал старый games.js в кэше
+    v = hashlib.md5(open(os.path.join(ROOT, "games.js"), "rb").read()).hexdigest()[:8]
+    t = re.sub(r'<script src="games\.js(\?v=\w+)?"></script>', '<script src="games.js?v=' + v + '"></script>', t)
     open(ip, "w", encoding="utf-8", newline="\n").write(t)
     # sitemap и robots
     today = date.today().isoformat()
