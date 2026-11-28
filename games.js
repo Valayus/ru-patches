@@ -18,6 +18,10 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PC"
 window.GAMES = [
+  { title: "Arc Rise Fantasia", platform: "Wii", status: "ready", version: "1.1", date: "2026-11-28", size: "354 МБ",
+    needs: "Американская версия (RPJE7U), свой чистый образ, Windows 10/11, ~10 ГБ места. Dolphin или Wii через USB Loader GX / WiiFlow",
+    coverUrl: "https://art.gametdb.com/wii/coverfullHQ/US/RPJE7U.png", coverCrop: "right",
+    tg: "109", tag: "ARF" },
   { title: "Fire Emblem: Radiant Dawn", platform: "Wii", status: "ready", version: "1.0", date: "2026-11-28", size: "51 МБ",
     needs: "Европейская версия (RFEP01, Rev 1), свой образ, Windows. Dolphin или Wii через USB Loader GX / WiiFlow",
     coverUrl: "https://art.gametdb.com/wii/coverfullHQ/EN/RFEP01.png", coverCrop: "right",
@@ -99,10 +103,6 @@ window.GAMES = [
   { title: "Lord of Magna: Maiden Heaven", platform: "3DS", status: "ready", version: "1.0", date: "2026-11-21", size: "15 МБ",
     needs: "Американская версия (0004000000164300). Luma3DS или Azahar",
     coverUrl: "https://art.gametdb.com/3ds/coverM/US/BKKE.jpg",
-    tg: "" },
-  { title: "Arc Rise Fantasia", platform: "Wii", status: "ready", version: "1.0", date: "2026-11-20", size: "374 МБ",
-    needs: "Американская версия (RPJE7U), чистый образ, DolphinTool",
-    coverUrl: "https://art.gametdb.com/wii/coverfullHQ/US/RPJE7U.png", coverCrop: "right",
     tg: "" },
   { title: "Shin Megami Tensei: Devil Survivor Overclocked", platform: "3DS", status: "ready", version: "1.2", date: "2026-11-19", size: "16 МБ",
     needs: "Европейская версия (CTR-P-AMTP)",
