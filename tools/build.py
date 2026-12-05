@@ -1,7 +1,8 @@
 """Собирает из games.js страницы для поиска (Google):
   - <slug>/index.html — страница каждой игры;
   - список всех игр прямо в index.html (между метками GAMES-INDEX);
-  - sitemap.xml и robots.txt.
+  - sitemap.xml и robots.txt;
+  - маленькие обложки covers/<slug>.webp из coverUrl (нужен Pillow, без него пропускается).
 Запуск из папки сайта:  python tools/build.py
 """
 import hashlib, html, json, os, re, shutil, sys
@@ -141,8 +142,9 @@ def game_page(site, g):
         more.append(f'<a href="https://t.me/s/{e(site["channel"])}?q=%23{e(g["tag"])}" rel="noopener">Все версии #{e(g["tag"])}</a>')
     btn = (f'<a class="btn" href="{e(url)}" rel="noopener">Скачать в Telegram</a>' if url
            else '<span class="btn off">Скоро в канале</span>')
-    src = g.get("cover") and "../" + g["cover"] or g.get("coverUrl") or ""
-    crop = " crop-r" if g.get("coverCrop") == "right" else ""
+    own = g.get("cover") or g.get("_thumb")
+    src = own and "../" + own or g.get("coverUrl") or ""
+    crop = " crop-r" if not own and g.get("coverCrop") == "right" else ""
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication",
           "name": f'{g["title"]} — русификатор', "applicationCategory": "GameApplication",
           "operatingSystem": p[1], "inLanguage": "ru", "url": BASE + gslug(g) + "/",
@@ -165,7 +167,7 @@ def game_page(site, g):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Unbounded:wght@800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{PAGE_CSS}</style>
 <script>try{{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
@@ -195,6 +197,43 @@ def game_page(site, g):
 """
 
 
+def thumbs(games):
+    """Скачивает coverUrl и делает лёгкую копию covers/<slug>.webp. Возвращает {slug: метка версии}."""
+    d = os.path.join(ROOT, "covers"); os.makedirs(d, exist_ok=True)
+    sf = os.path.join(d, "sources.json")
+    try: src = json.load(open(sf, encoding="utf-8"))
+    except Exception: src = {}
+    try:
+        from PIL import Image
+        import io, urllib.request
+    except ImportError:
+        Image = None
+        print("Pillow не установлен: новые обложки не сделаны (pip install pillow)")
+    have, keep = {}, set()
+    for g in games:
+        s, u = gslug(g), g.get("coverUrl")
+        if not u or g.get("cover"): continue
+        f = os.path.join(d, s + ".webp"); key = u + "|" + (g.get("coverCrop") or "")
+        if Image and (src.get(s) != key or not os.path.exists(f)):
+            try:
+                req = urllib.request.Request(u, headers={"User-Agent": "ru-patches-build/1.0"})
+                im = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=40).read())).convert("RGB")
+                if g.get("coverCrop") == "right":  # развёртка коробки: берём лицевую часть 3:4 справа
+                    w, h = im.size; cw = min(w, round(h * 3 / 4)); im = im.crop((w - cw, 0, w, h))
+                im.thumbnail((480, 640), Image.LANCZOS)
+                im.save(f, "WEBP", quality=80, method=6)
+                src[s] = key
+            except Exception as ex:
+                print(f"Обложка не скачалась ({s}): {ex}")
+        if os.path.exists(f) and src.get(s) == key:
+            have[s] = hashlib.md5(open(f, "rb").read()).hexdigest()[:6]; keep.add(s)
+    for n in os.listdir(d):  # убрать обложки удалённых игр
+        if n.endswith(".webp") and n[:-5] not in keep and n[:-5] in src:
+            os.remove(os.path.join(d, n)); src.pop(n[:-5], None)
+    json.dump(src, open(sf, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1, sort_keys=True)
+    return have
+
+
 def index_block(site, games):
     rows = []
     for name, full, _ in PLATS:
@@ -211,6 +250,9 @@ def main():
     except Exception: pass
     site, games = load()
     games = [norm(site, g) for g in games]
+    th = thumbs(games)
+    for g in games:
+        if gslug(g) in th: g["_thumb"] = f"covers/{gslug(g)}.webp?v={th[gslug(g)]}"
     # удалить старые сгенерированные страницы
     for d in os.listdir(ROOT):
         f = os.path.join(ROOT, d, "index.html")
@@ -231,6 +273,8 @@ def main():
     # метка версии, чтобы браузер не держал старый games.js в кэше
     v = hashlib.md5(open(os.path.join(ROOT, "games.js"), "rb").read()).hexdigest()[:8]
     t = re.sub(r'<script src="games\.js(\?v=\w+)?"></script>', '<script src="games.js?v=' + v + '"></script>', t)
+    t = re.sub(r"<!-- THUMBS -->.*?<!-- /THUMBS -->",
+               lambda m: "<!-- THUMBS --><script>window.THUMBS=" + json.dumps(th, sort_keys=True) + "</script><!-- /THUMBS -->", t, flags=re.S)
     open(ip, "w", encoding="utf-8", newline="\n").write(t)
     # sitemap и robots
     today = date.today().isoformat()
