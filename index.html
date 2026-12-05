@@ -240,7 +240,7 @@ footer p{margin:0 0 6px}
   <button class="theme" id="theme" type="button">Сменить тему</button>
 </footer>
 
-<!-- THUMBS --><script>window.THUMBS={"arc-rise-fantasia-wii": "a37ae8", "atelier-ryza-2-lost-legends-the-secret-fairy-dx-switch": "50b857", "atelier-ryza-3-alchemist-of-the-end-the-secret-key-dx-switch": "f8d2b8", "atelier-ryza-ever-darkness-the-secret-hideout-dx-switch": "dec024", "blue-reflection-quartet-switch": "5de2a0", "fantasy-life-3ds": "4160c9", "fire-emblem-fortune-s-weave-switch-2": "1f56be", "fire-emblem-path-of-radiance-gamecube": "099ab7", "fire-emblem-radiant-dawn-wii": "8cdd42", "hyrule-warriors-age-of-imprisonment-switch-2": "95e50c", "inazuma-eleven-victory-road-pc": "7b7294", "lord-of-magna-maiden-heaven-3ds": "31152f", "pandora-s-tower-wii": "1a6691", "pokemon-pokopia-switch-2": "020b9d", "radiant-historia-perfect-chronology-3ds": "aba9f2", "resonance-of-fate-4k-hd-edition-pc": "500e08", "rodea-the-sky-soldier-3ds": "92474b", "shin-megami-tensei-devil-survivor-2-record-breaker-3ds": "7bfdca", "shin-megami-tensei-devil-survivor-overclocked-3ds": "0e913f", "splatoon-raiders-switch-2": "74a52e", "star-fox-switch-2": "577b6a", "stella-glow-3ds": "b356b0", "trauma-team-wii": "916391", "xenoblade-chronicles-2-switch-2": "f803fc", "xenoblade-chronicles-definitive-edition-switch-2": "69efdb", "xenoblade-chronicles-x-definitive-edition-switch": "de077e", "xenoblade-chronicles-x-definitive-edition-switch-2": "74ff67"}</script><!-- /THUMBS -->
+<!-- THUMBS --><script>window.THUMBS={"arc-rise-fantasia-wii": "c8f426", "atelier-ryza-2-lost-legends-the-secret-fairy-dx-switch": "bd0699", "atelier-ryza-3-alchemist-of-the-end-the-secret-key-dx-switch": "69ed44", "atelier-ryza-ever-darkness-the-secret-hideout-dx-switch": "d85f10", "blue-reflection-quartet-switch": "fd9afd", "fantasy-life-3ds": "3651d7", "fire-emblem-fortune-s-weave-switch-2": "d801b0", "fire-emblem-path-of-radiance-gamecube": "68a2b2", "fire-emblem-radiant-dawn-wii": "8b0cee", "hyrule-warriors-age-of-imprisonment-switch-2": "9430e4", "inazuma-eleven-victory-road-pc": "5c2c03", "lord-of-magna-maiden-heaven-3ds": "784b0f", "pandora-s-tower-wii": "2ab27e", "pokemon-pokopia-switch-2": "2b4e14", "radiant-historia-perfect-chronology-3ds": "95528b", "resonance-of-fate-4k-hd-edition-pc": "5a75e4", "rodea-the-sky-soldier-3ds": "74c00c", "shin-megami-tensei-devil-survivor-2-record-breaker-3ds": "f5e723", "shin-megami-tensei-devil-survivor-overclocked-3ds": "3560f8", "splatoon-raiders-switch-2": "bce6fb", "star-fox-switch-2": "383d82", "stella-glow-3ds": "db658c", "trauma-team-wii": "f09eec", "xenoblade-chronicles-2-switch-2": "0419a6", "xenoblade-chronicles-definitive-edition-switch-2": "1d16ef", "xenoblade-chronicles-x-definitive-edition-switch": "511825", "xenoblade-chronicles-x-definitive-edition-switch-2": "197f75"}</script><!-- /THUMBS -->
 <script src="games.js?v=f6d7b90c"></script>
 <script>
 // обложка: свой файл из covers/ → ссылка coverUrl → заглушка
@@ -275,13 +275,14 @@ window.coverFail = function(img){
   }
   function plural(n, a, b, c){var x=n%10,y=n%100; return (x==1&&y!=11)?a:(x>=2&&x<=4&&(y<10||y>=20))?b:c}
   function pl(g){ return byName[g.platform] || PLATS[PLATS.length-1] }
-  function coverHTML(g, withStatus){
+  function coverHTML(g, withStatus, eager){
+    var ld = eager ? (eager === 1 ? 'fetchpriority="high"' : 'loading="eager"') : 'loading="lazy"';
     // своя картинка (cover: "covers/...") важнее ссылки; без них — заглушка
     var own = g.cover || thumb(g), src = own || g.coverUrl || "", alt = own ? (g.coverUrl || "") : "";
     return '<div class="cover' + (!own && g.coverCrop === "right" ? ' crop-r' : '') + '" style="--pc:var(' + pl(g).col + ')">' +
       '<div class="ph"><span>' + esc(pl(g).full) + '</span><strong>' + esc(g.title) + '</strong></div>' +
-      '<img class="bg" src="' + esc(src) + '" data-alt="' + esc(alt) + '" alt="" aria-hidden="true" loading="lazy" referrerpolicy="no-referrer" onerror="coverFail(this)">' +
-      '<img class="fg" src="' + esc(src) + '" data-alt="' + esc(alt) + '" alt="Обложка: ' + esc(g.title) + '" loading="lazy" referrerpolicy="no-referrer" onload="this.parentNode.classList.add(\'has\')" onerror="coverFail(this)">' +
+      '<img class="bg" src="' + esc(src) + '" data-alt="' + esc(alt) + '" alt="" aria-hidden="true" ' + ld + ' referrerpolicy="no-referrer" onerror="coverFail(this)">' +
+      '<img class="fg" src="' + esc(src) + '" data-alt="' + esc(alt) + '" alt="Обложка: ' + esc(g.title) + '" ' + ld + ' referrerpolicy="no-referrer" onload="this.parentNode.classList.add(\'has\')" onerror="coverFail(this)">' +
       (withStatus ? '<span class="status ' + esc(g.status) + '">' + (ST[g.status] || "") + '</span>' : '') +
     '</div>';
   }
@@ -321,9 +322,9 @@ window.coverFail = function(img){
 
   // --- новые переводы: последние выложенные ---
   var fresh = G.filter(function(g){ return link(g) && g.date }).sort(function(a,b){ return b.date.localeCompare(a.date) }).slice(0, 6);
-  document.getElementById("fresh").innerHTML = fresh.map(function(g){
+  document.getElementById("fresh").innerHTML = fresh.map(function(g, i){
     return '<a class="mini" href="' + esc(link(g)) + '" target="_blank" rel="noopener" style="--pc:var(' + pl(g).col + ')">' +
-      coverHTML(g, false) +
+      coverHTML(g, false, i === 0 ? 1 : i < 4 ? 2 : 0) +
       '<span class="t">' + esc(g.title) + '</span>' +
       '<span class="m"><i>' + esc(g.platform) + '</i> · ' + fmtDate(g.date) + '</span></a>';
   }).join("");

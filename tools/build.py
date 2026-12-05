@@ -213,15 +213,15 @@ def thumbs(games):
     for g in games:
         s, u = gslug(g), g.get("coverUrl")
         if not u or g.get("cover"): continue
-        f = os.path.join(d, s + ".webp"); key = u + "|" + (g.get("coverCrop") or "")
+        f = os.path.join(d, s + ".webp"); key = u + "|" + (g.get("coverCrop") or "") + "|300"
         if Image and (src.get(s) != key or not os.path.exists(f)):
             try:
                 req = urllib.request.Request(u, headers={"User-Agent": "ru-patches-build/1.0"})
                 im = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=40).read())).convert("RGB")
                 if g.get("coverCrop") == "right":  # развёртка коробки: берём лицевую часть 3:4 справа
                     w, h = im.size; cw = min(w, round(h * 3 / 4)); im = im.crop((w - cw, 0, w, h))
-                im.thumbnail((480, 640), Image.LANCZOS)
-                im.save(f, "WEBP", quality=80, method=6)
+                im.thumbnail((300, 400), Image.LANCZOS)
+                im.save(f, "WEBP", quality=75, method=6)
                 src[s] = key
             except Exception as ex:
                 print(f"Обложка не скачалась ({s}): {ex}")
