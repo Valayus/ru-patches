@@ -16,8 +16,28 @@ window.SITE = {
 // ===== ИГРЫ =====
 // status: "ready" — готово (Переведено · Проверено), "beta" — бета, "soon" — в процессе
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
-// platform: "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PC"
+// platform: "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PC"
 window.GAMES = [
+  { title: "Wild Arms 3", platform: "PS2", status: "ready", version: "1.4", date: "2026-12-06", size: "21 МБ",
+    needs: "Американская версия (SCUS-97203), свой образ .iso, Windows. PCSX2 или PS2",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97203.jpg",
+    tg: "130", tag: "WA3" },
+  { title: "Wild Arms 4", platform: "PS2", status: "ready", version: "1.0", date: "2026-12-06", size: "85 МБ",
+    needs: "Американская версия (SLUS-21292), свой образ .iso, ещё 4,4 ГБ места. PCSX2",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21292.jpg",
+    tg: "131", tag: "WA4" },
+  { title: "Wild Arms 5", platform: "PS2", status: "beta", version: "0.9", date: "2026-12-06", size: "2,2 МБ",
+    needs: "Американская версия (SLUS-21615), свой образ .iso, ещё 4,4 ГБ места. PCSX2",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21615.jpg",
+    tg: "132", tag: "WA5" },
+  { title: "Wild Arms 2", platform: "PS1", status: "ready", version: "1.6", date: "2026-12-05", size: "2,9 МБ",
+    needs: "Американская версия, 2 диска .bin/.cue, Windows. DuckStation, ePSXe и др., нужен BIOS PS1",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SCUS-94484.jpg",
+    tg: "125", tag: "WA2" },
+  { title: "Wild Arms Alter Code: F", platform: "PS2", status: "ready", version: "1.0", date: "2026-12-01", size: "5,3 МБ",
+    needs: "Американская версия (SLUS-20937), свой образ .iso, Windows. PCSX2 или PS2",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20937.jpg",
+    tg: "121", tag: "WAACF" },
   { title: "Arc Rise Fantasia", platform: "Wii", status: "ready", version: "1.1", date: "2026-11-28", size: "354 МБ",
     needs: "Американская версия (RPJE7U), свой чистый образ, Windows 10/11, ~10 ГБ места. Dolphin или Wii через USB Loader GX / WiiFlow",
     coverUrl: "https://art.gametdb.com/wii/coverfullHQ/US/RPJE7U.png", coverCrop: "right",
