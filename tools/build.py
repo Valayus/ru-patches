@@ -272,7 +272,7 @@ def main():
     t = re.sub(r"<!-- GAMES-INDEX -->.*?<!-- /GAMES-INDEX -->",
                lambda m: "<!-- GAMES-INDEX -->\n" + index_block(site, games) + "\n<!-- /GAMES-INDEX -->", t, flags=re.S)
     # метка версии, чтобы браузер не держал старый games.js в кэше
-    v = hashlib.md5(open(os.path.join(ROOT, "games.js"), "rb").read()).hexdigest()[:8]
+    v = hashlib.md5(open(os.path.join(ROOT, "games.js"), "rb").read().replace(b"\r\n", b"\n")).hexdigest()[:8]
     t = re.sub(r'<script src="games\.js(\?v=\w+)?"></script>', '<script src="games.js?v=' + v + '"></script>', t)
     t = re.sub(r"<!-- THUMBS -->.*?<!-- /THUMBS -->",
                lambda m: "<!-- THUMBS --><script>window.THUMBS=" + json.dumps(th, sort_keys=True) + "</script><!-- /THUMBS -->", t, flags=re.S)
