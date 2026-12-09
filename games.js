@@ -16,8 +16,24 @@ window.SITE = {
 // ===== ИГРЫ =====
 // status: "ready" — готово (Переведено · Проверено), "beta" — бета, "soon" — в процессе
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
-// platform: "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PC"
+// platform: "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PSP", "PC"
 window.GAMES = [
+  { title: "Xenoblade Chronicles 3", platform: "Switch 2", status: "ready", version: "1.1", date: "2026-12-09", size: "27 МБ",
+    needs: "Switch 2 Edition версии 3.0.0, язык игры English, эмулятор Switch 2. Перевод Kaizoku813, перенос и новый контент — @translateval",
+    coverUrl: "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/xenobladechronicles3nintendoswitch2edition/1x1_XenobladeChronicles3_NS2Edition_image500w.jpg",
+    tg: "141", tag: "XC3NS2E" },
+  { title: "Wild Arms XF", platform: "PSP", status: "beta", version: "0.9", date: "2026-12-09", size: "4 МБ",
+    needs: "Европейская версия (ULES-01085), образ .iso или .cso, около 4 ГБ места, Windows. PPSSPP или PSP с CFW",
+    coverUrl: "https://upload.wikimedia.org/wikipedia/en/1/1a/Wild_Arms_XF.jpg",
+    tg: "140", tag: "WAXF" },
+  { title: "Wild Arms", platform: "PS1", status: "ready", version: "1.0", date: "2026-12-08", size: "9,2 МБ",
+    needs: "Американская версия (SCUS-94608), образ .bin/.cue или .img/.ccd, Windows. DuckStation, ePSXe и др., нужен BIOS PS1",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SCUS-94608.jpg",
+    tg: "139", tag: "WA" },
+  { title: "Atelier Ayesha: The Alchemist of Dusk DX", platform: "Switch", status: "soon", text: "done", version: "1.0", date: "2026-12-08",
+    needs: "Американская версия (0100D9D00EE8C000), 1.0.0 без обновлений, язык English. Atmosphere или эмулятор",
+    coverUrl: "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_AtelierAyeshaTheAlchemistofDuskDX_image500w.jpg",
+    tg: "" },
   { title: "Wild Arms 3", platform: "PS2", status: "ready", version: "1.4", date: "2026-12-06", size: "21 МБ",
     needs: "Американская версия (SCUS-97203), свой образ .iso, Windows. PCSX2 или PS2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97203.jpg",
