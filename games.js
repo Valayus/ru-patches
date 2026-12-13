@@ -18,6 +18,10 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PSP", "PC"
 window.GAMES = [
+  { title: "Pandora's Tower", platform: "Wii", status: "ready", version: "1.0", date: "2026-12-13", size: "9,1 МБ",
+    needs: "Европейская версия (SX3P01), свой чистый образ, Windows 10/11, ~10 ГБ места. Dolphin или Wii через USB Loader GX / WiiFlow / Riivolution",
+    coverUrl: "https://art.gametdb.com/wii/coverfullHQ/EN/SX3P01.png", coverCrop: "right",
+    tg: "146", tag: "PT" },
   { title: "Shin Megami Tensei: Devil Survivor Overclocked", platform: "3DS", status: "ready", version: "1.2", date: "2026-12-13", size: "139 МБ",
     needs: "Европейская версия (CTR-P-AMTP, 000400000009C000). Azahar / Citra или 3DS с Luma3DS",
     coverUrl: "https://art.gametdb.com/3ds/coverM/EN/AMTP.jpg",
@@ -171,9 +175,5 @@ window.GAMES = [
   { title: "Rodea the Sky Soldier", platform: "3DS", status: "soon", text: "done", version: "", date: "", size: "",
     needs: "Европейская версия (CTR-P-AR6P, 0004000000169500)",
     coverUrl: "https://art.gametdb.com/3ds/coverM/EN/AR6P.jpg",
-    tg: "" },
-  { title: "Pandora's Tower", platform: "Wii", status: "soon", text: "done", version: "", date: "", size: "",
-    needs: "Европейская версия",
-    coverUrl: "https://art.gametdb.com/wii/coverfullHQ/EN/SX3P01.png", coverCrop: "right",
     tg: "" },
 ];
