@@ -18,6 +18,10 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PSP", "PC"
 window.GAMES = [
+  { title: "Atelier Ayesha: The Alchemist of Dusk DX", platform: "Switch", status: "ready", version: "1.0", date: "2026-12-15", size: "346 МБ",
+    needs: "Американская версия (0100D9D00EE8C000), 1.0.0 без обновлений, язык English. Эмулятор (Eden, Ryujinx) или Atmosphere (на консоли не проверялся)",
+    coverUrl: "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_AtelierAyeshaTheAlchemistofDuskDX_image500w.jpg",
+    tg: "147", tag: "AATAoDDX" },
   { title: "Pandora's Tower", platform: "Wii", status: "ready", version: "1.0", date: "2026-12-13", size: "9,1 МБ",
     needs: "Европейская версия (SX3P01), свой чистый образ, Windows 10/11, ~10 ГБ места. Dolphin или Wii через USB Loader GX / WiiFlow / Riivolution",
     coverUrl: "https://art.gametdb.com/wii/coverfullHQ/EN/SX3P01.png", coverCrop: "right",
@@ -58,10 +62,6 @@ window.GAMES = [
     needs: "Американская версия (SCUS-94608), образ .bin/.cue или .img/.ccd, Windows. DuckStation, ePSXe и др., нужен BIOS PS1",
     coverUrl: "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SCUS-94608.jpg",
     tg: "139", tag: "WA" },
-  { title: "Atelier Ayesha: The Alchemist of Dusk DX", platform: "Switch", status: "soon", text: "done", version: "1.0", date: "2026-12-08",
-    needs: "Американская версия (0100D9D00EE8C000), 1.0.0 без обновлений, язык English. Atmosphere или эмулятор",
-    coverUrl: "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_AtelierAyeshaTheAlchemistofDuskDX_image500w.jpg",
-    tg: "" },
   { title: "Wild Arms 3", platform: "PS2", status: "ready", version: "1.4", date: "2026-12-06", size: "21 МБ",
     needs: "Американская версия (SCUS-97203), свой образ .iso, Windows. PCSX2 или PS2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97203.jpg",
