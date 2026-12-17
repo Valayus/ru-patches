@@ -18,6 +18,14 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PSP", "PC"
 window.GAMES = [
+  { title: "Radiata Stories", platform: "PS2", status: "ready", version: "1.3", date: "2026-12-17", size: "255 МБ",
+    needs: "Американская версия (SLUS-21262), образ ISO, BIN или CSO, Windows 10/11, ~4,7 ГБ места (не FAT32). PCSX2. Японская озвучка по желанию, уже в архиве",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21262.jpg",
+    tg: "155", tag: "RS" },
+  { title: "Ar tonelico: Melody of Elemia", platform: "PS2", status: "soon", text: "done", version: "1.2", date: "2026-12-17",
+    needs: "Американская версия (SLUS-21445), образ ISO, Windows, ~3 ГБ места. PCSX2",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21445.jpg",
+    tg: "" },
   { title: "Atelier Shallie: Alchemists of the Dusk Sea DX", platform: "Switch", status: "beta", version: "0.9.7", date: "2026-12-16", size: "696 МБ",
     needs: "Версия 010005C00EE90000, 1.0.0 без обновлений, язык English. Эмулятор (Eden, Lichii) или Atmosphere (на консоли не проверялся)",
     coverUrl: "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_AtelierShallieAlchemistsOfTheDuskSeaDX_image500w.jpg",
@@ -54,11 +62,11 @@ window.GAMES = [
     needs: "Версия игры 3.0.0 (0400A3A01EE4C000), язык English. Эмулятор с модами (LayeredFS) или патч прямо в .nup",
     coverUrl: "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/pokemonpokopia/1x1_NSwitch2_PokemonPokopia_image500w.png",
     tg: "142", tag: "PP" },
-  { title: "Mega Man Legends", platform: "PS1", status: "soon", text: "done", version: "1.2.3", date: "2026-12-15",
+  { title: "Mega Man Legends", platform: "PS1", status: "soon", text: "done", version: "1.2.4", date: "2026-12-16",
     needs: "Американская версия (SLUS-00603), образ .bin/.cue или .img/.ccd, Windows. DuckStation, ePSXe и др.",
     coverUrl: "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLUS-00603.jpg",
     tg: "" },
-  { title: "Mega Man Legends 2", platform: "PS1", status: "soon", text: "done", version: "1.2", date: "2026-12-15",
+  { title: "Mega Man Legends 2", platform: "PS1", status: "soon", text: "done", version: "1.3", date: "2026-12-16",
     needs: "Американская версия (SLUS-01140), образ .bin/.cue или .img/.ccd, Windows. DuckStation, ePSXe и др.",
     coverUrl: "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLUS-01140.jpg",
     tg: "" },
