@@ -10,7 +10,7 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://valayus.github.io/ru-patches/"
-PLATS = [("3DS", "Nintendo 3DS", "#d6383b"), ("Wii", "Nintendo Wii", "#2b9fd8"),
+PLATS = [("DS", "Nintendo DS", "#a8577e"), ("3DS", "Nintendo 3DS", "#d6383b"), ("Wii", "Nintendo Wii", "#2b9fd8"),
          ("GameCube", "Nintendo GameCube", "#6e4bc4"), ("Switch", "Nintendo Switch", "#e4472c"),
          ("Switch 2", "Nintendo Switch 2", "#0f9d8f"), ("PS1", "PlayStation", "#5b6576"), ("PS2", "PlayStation 2", "#2b3fa0"), ("PS3", "PlayStation 3", "#7a3b8f"),
          ("PSP", "PlayStation Portable", "#3d5568"),
