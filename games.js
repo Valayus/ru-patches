@@ -88,7 +88,7 @@ window.GAMES = [
     tg: "" },
   { title: "Venus & Braves", platform: "PSP", status: "soon", text: "wip", version: "", date: "", size: "",
     needs: "Японская версия (NPJH-50376, 1.00). PPSSPP",
-    coverUrl: "https://upload.wikimedia.org/wikipedia/en/e/e0/Venus%26Bravescover.png",
+    coverUrl: "https://raw.githubusercontent.com/dipubadatya/psp-covers-hd/main/covers/Venus%20%26%20Braves%20-%20Majo%20to%20Megami%20to%20Horobi%20no%20Yogen%20(Japan%2C%20Asia).jpg",
     tg: "" },
   { title: "Ar tonelico Qoga: Knell of Ar Ciel", platform: "PS3", status: "soon", text: "done", version: "", date: "", size: "",
     needs: "Американская версия (BLUS30639, 01.00). RPCS3",
