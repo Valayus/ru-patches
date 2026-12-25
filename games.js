@@ -18,6 +18,10 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "DS", "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PS3", "PSP", "PC"
 window.GAMES = [
+  { title: "Shadow Hearts II: Director's Cut", platform: "PS2", status: "ready", version: "2.2.1", date: "2026-12-25", size: "146 МБ",
+    needs: "Японская версия «PlayStation 2 the Best» (SLPS-73214 и SLPS-73215), свои образы обоих дисков, ~10 ГБ места. Установщики для Windows и для Linux, Steam Deck. PCSX2",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-73214.jpg",
+    tg: "176", tag: "SH2DC" },
   { title: "Mega Man Legends 2", platform: "PS1", status: "ready", version: "2.1", date: "2026-12-25", size: "19 МБ",
     needs: "Американская версия (SLUS-01140), образ .cue/.bin, .img/.ccd, .mdf/.mds, .chd или .ecm (не .iso и не .pbp), ~700 МБ места. Установщики для Windows и для Linux, Steam Deck, macOS. DuckStation, ePSXe и др.",
     coverUrl: "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLUS-01140.jpg",
@@ -25,10 +29,6 @@ window.GAMES = [
   { title: "7 (Seven): Molmorth no Kiheitai", platform: "PS2", status: "soon", text: "done", version: "1.3", date: "2026-12-25",
     needs: "Японская версия (SLPS-25025, 2.00), образ ISO или CSO, Windows 10/11, ~4 ГБ места (для CSO 8 ГБ). PCSX2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-25025.jpg",
-    tg: "" },
-  { title: "Shadow Hearts II: Director's Cut", platform: "PS2", status: "soon", text: "done", version: "1.5", date: "2026-12-25",
-    needs: "Японская версия «PlayStation 2 the Best» (SLPS-73214 и SLPS-73215), свои образы обоих дисков, Windows 10/11, ~10 ГБ места. PCSX2",
-    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-73214.jpg",
     tg: "" },
   { title: "Rogue Galaxy", platform: "PS2", status: "soon", text: "done", version: "1.0", date: "2026-12-25",
     needs: "Американская версия (SCUS-97490), образ ISO, Windows, ~7 ГБ места. PCSX2",
