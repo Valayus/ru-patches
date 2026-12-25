@@ -18,6 +18,10 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "DS", "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PS3", "PSP", "PC"
 window.GAMES = [
+  { title: "Ar tonelico: Melody of Elemia", platform: "PS2", status: "ready", version: "1.9.8", date: "2026-12-26", size: "208 МБ",
+    needs: "Американская версия (SLUS-21445), образ ISO, BIN/CUE, IMG, MDF, NRG, CSO, ZSO или GZ (CHD — через chdman), до 7 ГБ места. Установщики для Windows и для Linux, Steam Deck. PCSX2",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21445.jpg",
+    tg: "183", tag: "ATMoE" },
   { title: "Shadow Hearts II: Director's Cut", platform: "PS2", status: "ready", version: "2.2.1", date: "2026-12-25", size: "146 МБ",
     needs: "Японская версия «PlayStation 2 the Best» (SLPS-73214 и SLPS-73215), свои образы обоих дисков, ~10 ГБ места. Установщики для Windows и для Linux, Steam Deck. PCSX2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-73214.jpg",
@@ -153,10 +157,6 @@ window.GAMES = [
   { title: "Valkyrie Profile 2: Silmeria", platform: "PS2", status: "soon", text: "done", version: "1.1", date: "2026-12-21",
     needs: "Американская версия (SLUS-21452), чистый образ ISO, Windows 10/11, ~4,7 ГБ места (не FAT32). PCSX2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21452.jpg",
-    tg: "" },
-  { title: "Ar tonelico: Melody of Elemia", platform: "PS2", status: "soon", text: "done", version: "1.9.6", date: "2026-12-20",
-    needs: "Американская версия (SLUS-21445), образ ISO, BIN, IMG, MDF, CSO или GZ, Windows, ~3 ГБ места. PCSX2",
-    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21445.jpg",
     tg: "" },
   { title: "Yggdra Union: We'll Never Fight Alone", platform: "Switch", status: "soon", text: "wip", version: "", date: "", size: "",
     needs: "Западная версия (0100725019978000)",
