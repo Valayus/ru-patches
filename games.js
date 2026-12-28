@@ -18,6 +18,10 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "DS", "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PS3", "PSP", "PC"
 window.GAMES = [
+  { title: "Star Ocean: Till the End of Time", platform: "PS2", status: "ready", version: "1.4", date: "2026-12-28", size: "123 МБ",
+    needs: "Американская версия, два диска (SLUS-20488, SLUS-20891), образы ISO, обычные или с андабом, 5 ГБ места на каждый диск. Установщики для Windows и для Linux. PCSX2",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20488.jpg",
+    tg: "208", tag: "SOTtEoT" },
   { title: "Growlanser", platform: "PSP", status: "ready", version: "1.5.2", date: "2026-12-28", size: "8,5 МБ",
     needs: "Японская версия (ULJM-05423), образ ISO, ~1,3 ГБ места. Установщик для Windows и скрипт для Linux. PPSSPP или PSP с CFW",
     coverUrl: "https://raw.githubusercontent.com/dipubadatya/psp-covers-hd/main/covers/Growlanser%20(Asia).jpg",
@@ -153,10 +157,6 @@ window.GAMES = [
   { title: "Ar nosurge: Ode to an Unborn Star DX", platform: "Switch", status: "soon", text: "done", version: "1.1", date: "2026-12-23",
     needs: "Японская версия (01003CF0128DE000) с обновлением 1.0.1, ~1,5 ГБ места. Atmosphere или эмулятор (Ryujinx, Eden)",
     coverUrl: "https://art.gametdb.com/switch/coverM/JA/AY7FA.jpg",
-    tg: "" },
-  { title: "Star Ocean: Till the End of Time", platform: "PS2", status: "soon", text: "done", version: "1.1", date: "2026-12-23",
-    needs: "Американская версия, два диска (SLUS-20488, SLUS-20891), чистые образы ISO, ~9,5 ГБ места (не FAT32). PCSX2",
-    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20488.jpg",
     tg: "" },
   { title: "Suikoden III", platform: "PS2", status: "soon", text: "done", version: "1.0", date: "2026-12-22",
     needs: "Американская версия (SLUS-20387, 1.00), образ ISO, CSO или GZ, Windows, ~4,3 ГБ места (не FAT32). PCSX2",
