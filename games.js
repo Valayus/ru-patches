@@ -18,6 +18,10 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "DS", "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PS3", "PSP", "PC"
 window.GAMES = [
+  { title: "TearRing Saga", platform: "PS1", status: "ready", version: "1.4", date: "2026-12-29", size: "10,4 МБ",
+    needs: "Японская версия (SLPS-03177), чистый образ .cue/.bin, .img/.ccd, .mdf, .ecm, .pbp или .chd (не .iso), 600 МБ места (для .ecm, .pbp и .chd 1,2 ГБ). Установщики для Windows и для Linux, для macOS и Android есть патч .xdelta. DuckStation и др.",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLPS-03177.jpg",
+    tg: "231", tag: "TRS" },
   { title: "Ar tonelico II: Melody of Metafalica", platform: "PS2", status: "ready", version: "1.2.10", date: "2026-12-28", size: "1–1,9 ГБ",
     needs: "Американская версия (SLUS-21788), образ ISO: обычный (архив from_USA, 1,9 ГБ) или с патчем Project Metafalica 2.01 (архив from_Metafalica, 1 ГБ), 5 ГБ места. Установщики для Windows и для Linux, macOS. PCSX2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21788.jpg",
@@ -57,10 +61,6 @@ window.GAMES = [
   { title: "Valkyrie Profile 2: Silmeria", platform: "PS2", status: "soon", text: "done", version: "1.4", date: "2026-12-27",
     needs: "Американская версия (SLUS-21452), чистый образ ISO, Windows 10/11, ~4,7 ГБ места (не FAT32). PCSX2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21452.jpg",
-    tg: "" },
-  { title: "TearRing Saga", platform: "PS1", status: "soon", text: "done", version: "1.1", date: "2026-12-27",
-    needs: "Японская версия (SLPS-03177), образ .cue/.bin, .img/.ccd, .mdf, .ecm или .pbp (не .iso), ~600 МБ места. Установщик для Windows, для Linux, macOS и Android есть патч .xdelta. DuckStation и др.",
-    coverUrl: "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLPS-03177.jpg",
     tg: "" },
   { title: "Ar tonelico: Melody of Elemia", platform: "PS2", status: "ready", version: "1.9.8", date: "2026-12-26", size: "208 МБ",
     needs: "Американская версия (SLUS-21445), образ ISO, BIN/CUE, IMG, MDF, NRG, CSO, ZSO или GZ (CHD — через chdman), до 7 ГБ места. Установщики для Windows и для Linux, Steam Deck. PCSX2",
