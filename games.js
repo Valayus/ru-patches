@@ -18,6 +18,10 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "DS", "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PS3", "PSP", "PC"
 window.GAMES = [
+  { title: "Growlanser", platform: "PSP", status: "ready", version: "1.5.2", date: "2026-12-28", size: "8,5 МБ",
+    needs: "Японская версия (ULJM-05423), образ ISO, ~1,3 ГБ места. Установщик для Windows и скрипт для Linux. PPSSPP или PSP с CFW",
+    coverUrl: "https://raw.githubusercontent.com/dipubadatya/psp-covers-hd/main/covers/Growlanser%20(Asia).jpg",
+    tg: "199", tag: "G" },
   { title: "Suikoden V", platform: "PS2", status: "ready", version: "1.4.2", date: "2026-12-27", size: "166 МБ",
     needs: "Американская версия (SLUS-21291), образ ISO, BIN или CSO, можно с андабом, ~4,2 ГБ места. Японская озвучка по желанию: нужен ещё образ SLPM-66286. Установщики для Windows и для Linux. PCSX2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21291.jpg",
@@ -45,10 +49,6 @@ window.GAMES = [
   { title: "TearRing Saga", platform: "PS1", status: "soon", text: "done", version: "1.1", date: "2026-12-27",
     needs: "Японская версия (SLPS-03177), образ .cue/.bin, .img/.ccd, .mdf, .ecm или .pbp (не .iso), ~600 МБ места. Установщик для Windows, для Linux, macOS и Android есть патч .xdelta. DuckStation и др.",
     coverUrl: "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLPS-03177.jpg",
-    tg: "" },
-  { title: "Growlanser", platform: "PSP", status: "soon", text: "done", version: "1.1", date: "2026-12-27",
-    needs: "Японская версия (ULJM-05423), образ ISO или CSO, Windows 10/11, ~1,6 ГБ места (для CSO 2,9 ГБ). PPSSPP или PSP с CFW",
-    coverUrl: "https://raw.githubusercontent.com/dipubadatya/psp-covers-hd/main/covers/Growlanser%20(Asia).jpg",
     tg: "" },
   { title: "Ar tonelico II: Melody of Metafalica", platform: "PS2", status: "soon", text: "done", version: "1.2.2", date: "2026-12-27",
     needs: "Американская версия (SLUS-21788) с установленным фанатским патчем Project Metafalica 2.01, Windows, ~5,5 ГБ места. PCSX2",
