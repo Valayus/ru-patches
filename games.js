@@ -18,6 +18,10 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "DS", "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PS3", "PSP", "PC"
 window.GAMES = [
+  { title: "Tales of Destiny: Director's Cut", platform: "PS2", status: "ready", version: "1.8.1", date: "2026-12-29", size: "94,9 МБ",
+    needs: "Японская версия (SLPS-25842), образ ISO, BIN, MDF, CSO, ZSO, GZ или ZIP (CHD — через chdman), 4,5 ГБ места (не FAT32), для GZ, ZIP и CHD до 9,2 ГБ. Установщики для Windows и для Linux, Steam Deck, есть патч .xdelta. PCSX2",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-25842.jpg",
+    tg: "263", tag: "ToDDC" },
   { title: "Shadow Hearts: From the New World", platform: "PS2", status: "ready", version: "1.0", date: "2026-12-29", size: "27–668 МБ",
     needs: "Американская версия (SLUS-21326), чистый образ ISO, 4,5 ГБ места (не FAT32). Два архива на выбор: с английской озвучкой (27 МБ) или с японской, JPVoice (668 МБ). Установщики для Windows и для Linux, Steam Deck, macOS. PCSX2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21326.jpg",
@@ -50,10 +54,6 @@ window.GAMES = [
     needs: "Американская версия (SLUS-21291), образ ISO, BIN или CSO, можно с андабом, ~4,2 ГБ места. Японская озвучка по желанию: нужен ещё образ SLPM-66286. Установщики для Windows и для Linux. PCSX2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21291.jpg",
     tg: "192", tag: "S5" },
-  { title: "Tales of Destiny: Director's Cut", platform: "PS2", status: "soon", text: "done", version: "1.7", date: "2026-12-28",
-    needs: "Японская версия (SLPS-25842), чистый образ ISO, Windows 10/11, ~4,5 ГБ места (не FAT32). PCSX2",
-    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-25842.jpg",
-    tg: "" },
   { title: "TearRing Saga: Berwick Saga", platform: "PS2", status: "soon", text: "done", version: "1.1.5", date: "2026-12-28",
     needs: "Японская версия Premium Box (SLPS-25496, 1.02), ISO, ~4,3 ГБ места, программа для xdelta (Delta Patcher). PCSX2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-25497.jpg",
