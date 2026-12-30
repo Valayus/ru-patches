@@ -18,6 +18,10 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "DS", "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PS3", "PSP", "PC"
 window.GAMES = [
+  { title: "Star Ocean: First Departure R", platform: "Switch", status: "ready", version: "1.4.3", date: "2026-12-30", size: "19,6 МБ",
+    needs: "Американская версия (0100EBF00E702000) в NSP и prod.keys, 6 ГБ места. Собирает русский NSP (обновление 1.0.1 уже внутри) или ставит мод на игру 1.0.1. Установщики для Windows и для Linux, Steam Deck. Ryujinx, Eden, yuzu или Switch с Atmosphère (русский NSP на консоли не проверялся)",
+    coverUrl: "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_StarOceanFirstDepartureR_image500w.jpg",
+    tg: "287", tag: "SOFDR" },
   { title: "Venus & Braves", platform: "PSP", status: "ready", version: "1.4.2", date: "2026-12-30", size: "55,5 МБ",
     needs: "Японская версия: PSN (NPJH50376) или диск (ULJS00308, не проверялась), образ ISO, CSO или ZSO, 0,8 ГБ места (для CSO и ZSO 1,6 ГБ). Установщики для Windows и для Linux, есть патч .xdelta. PPSSPP, PSP с CFW или PS Vita с Adrenaline (на консолях не проверялся)",
     coverUrl: "https://raw.githubusercontent.com/dipubadatya/psp-covers-hd/main/covers/Venus%20%26%20Braves%20-%20Majo%20to%20Megami%20to%20Horobi%20no%20Yogen%20(Japan%2C%20Asia).jpg",
@@ -145,10 +149,6 @@ window.GAMES = [
   { title: "Final Fantasy Crystal Chronicles: My Life as a Darklord", platform: "Wii", status: "soon", text: "done", version: "1.0", date: "2026-12-23", size: "",
     needs: "Европейская версия WiiWare (WF2P, версия 2), файл WAD, Windows 10/11. Dolphin или Wii",
     coverUrl: "https://art.gametdb.com/wii/coverfullHQ/EN/WF2P.png", coverCrop: "right",
-    tg: "" },
-  { title: "Star Ocean: First Departure R", platform: "Switch", status: "soon", text: "done", version: "1.0", date: "2026-12-23",
-    needs: "Американская версия (0100EBF00E702000) с обновлением v65536, Windows, 5,1 ГБ места. Switch с Atmosphère или Ryujinx",
-    coverUrl: "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_StarOceanFirstDepartureR_image500w.jpg",
     tg: "" },
   { title: "Final Fantasy Crystal Chronicles: Ring of Fates", platform: "DS", status: "soon", text: "done", version: "1.0", date: "2026-12-23",
     needs: "Американская версия (AFXE), образ .nds, программа для xdelta (Delta Patcher)",
