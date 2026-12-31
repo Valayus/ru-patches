@@ -16,8 +16,12 @@ window.SITE = {
 // ===== ИГРЫ =====
 // status: "ready" — готово (Переведено · Проверено), "beta" — бета, "soon" — в процессе
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
-// platform: "DS", "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PS3", "PSP", "PC"
+// platform: "DS", "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PS3", "PSP", "PS Vita", "PC"
 window.GAMES = [
+  { title: "Ar tonelico Qoga: Knell of Ar Ciel", platform: "PS3", status: "ready", version: "1.0", date: "2026-12-31", size: "18 МБ – 2,8 ГБ",
+    needs: "Американская версия (BLUS30639), папка с игрой или ISO, RPCS3, до 6 ГБ места для папки и до 30 ГБ для ISO. Обязателен только файл 1 (18 МБ). Файлы 2–4 с роликами (2,8 ГБ) по желанию: без них ролики останутся английскими. Установщик для Windows. Для настоящей PS3 с HEN или CFW есть пробное дополнение (на приставке не проверялось)",
+    coverUrl: "https://art.gametdb.com/ps3/coverHQ/US/BLUS30639.jpg",
+    tg: "301", tag: "ARQKoAC" },
   { title: "Rogue Galaxy", platform: "PS2", status: "ready", version: "1.4", date: "2026-12-31", size: "14 МБ – 1,1 ГБ",
     needs: "Американская версия (SCUS-97490), образ ISO без других переводов, 7 ГБ места (для нестандартного образа на Windows 14 ГБ). Два архива на выбор: с английской озвучкой (14 МБ) или с японской, JPvoice (1,1 ГБ). Установщики для Windows и для Linux, есть патч .xdelta. PCSX2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97490.jpg",
@@ -170,13 +174,17 @@ window.GAMES = [
     needs: "Японская версия (SLPS-25172), образ ISO, Windows, ~3,7 ГБ места. PCSX2",
     coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-25172.jpg",
     tg: "" },
+  { title: "Tales of the Abyss", platform: "PS2", status: "soon", text: "wip", version: "", date: "", size: "",
+    needs: "Американская версия (SLUS-21386), образ ISO. PCSX2",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21386.jpg",
+    tg: "" },
+  { title: "Oreshika: Tainted Bloodlines", platform: "PS Vita", status: "soon", text: "wip", version: "", date: "", size: "",
+    needs: "Американская версия (PCSA00155). Vita3K",
+    coverUrl: "https://raw.githubusercontent.com/andiweli/hexflow-covers/main/Covers/PSVita/PCSA00155.png",
+    tg: "" },
   { title: "Yggdra Union: We'll Never Fight Alone", platform: "Switch", status: "soon", text: "wip", version: "", date: "", size: "",
     needs: "Западная версия (0100725019978000)",
     coverUrl: "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_YggdraUnionWellNeverFightAlone_image500w.jpg",
-    tg: "" },
-  { title: "Ar tonelico Qoga: Knell of Ar Ciel", platform: "PS3", status: "soon", text: "done", version: "", date: "", size: "",
-    needs: "Американская версия (BLUS30639, 01.00). RPCS3",
-    coverUrl: "https://art.gametdb.com/ps3/coverHQ/US/BLUS30639.jpg",
     tg: "" },
   { title: "Radiata Stories", platform: "PS2", status: "ready", version: "1.3", date: "2026-12-17", size: "255 МБ",
     needs: "Американская версия (SLUS-21262), образ ISO, BIN или CSO, Windows 10/11, ~4,7 ГБ места (не FAT32). PCSX2. Японская озвучка по желанию, уже в архиве",
