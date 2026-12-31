@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://valayus.github.io/ru-patches/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://valayus.github.io/ru-patches/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://valayus.github.io/ru-patches/rogue-galaxy-ps2/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/star-ocean-first-departure-r-switch/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/venus-braves-psp/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/mega-man-legends-ps1/</loc><lastmod>2026-12-30</lastmod></url>
@@ -19,7 +20,6 @@
   <url><loc>https://valayus.github.io/ru-patches/ar-tonelico-melody-of-elemia-ps2/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/shadow-hearts-ii-director-s-cut-ps2/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/mega-man-legends-2-ps1/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://valayus.github.io/ru-patches/rogue-galaxy-ps2/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/growlanser-wayfarer-of-time-psp/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/growlanser-iv-wayfarer-of-the-time-ps2/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/growlanser-vi-precarious-world-ps2/</loc><lastmod>2026-12-24</lastmod></url>
@@ -39,8 +39,8 @@
   <url><loc>https://valayus.github.io/ru-patches/ar-nosurge-ode-to-an-unborn-star-dx-switch/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/suikoden-iii-ps2/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/tales-of-destiny-2-ps2/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://valayus.github.io/ru-patches/yggdra-union-we-ll-never-fight-alone-switch/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://valayus.github.io/ru-patches/ar-tonelico-qoga-knell-of-ar-ciel-ps3/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://valayus.github.io/ru-patches/yggdra-union-we-ll-never-fight-alone-switch/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://valayus.github.io/ru-patches/ar-tonelico-qoga-knell-of-ar-ciel-ps3/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/radiata-stories-ps2/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/atelier-shallie-alchemists-of-the-dusk-sea-dx-switch/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/xenoblade-chronicles-definitive-edition-switch-2/</loc><lastmod>2026-12-15</lastmod></url>
@@ -79,5 +79,5 @@
   <url><loc>https://valayus.github.io/ru-patches/lord-of-magna-maiden-heaven-3ds/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/stella-glow-3ds/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://valayus.github.io/ru-patches/radiant-historia-perfect-chronology-3ds/</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://valayus.github.io/ru-patches/rodea-the-sky-soldier-3ds/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://valayus.github.io/ru-patches/rodea-the-sky-soldier-3ds/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

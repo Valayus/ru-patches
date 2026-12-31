@@ -18,6 +18,10 @@ window.SITE = {
 // text (только для "soon"): "done" — текст уже готов, "wip" — текст ещё переводится
 // platform: "DS", "3DS", "Wii", "GameCube", "Switch", "Switch 2", "PS1", "PS2", "PS3", "PSP", "PC"
 window.GAMES = [
+  { title: "Rogue Galaxy", platform: "PS2", status: "ready", version: "1.4", date: "2026-12-31", size: "14 МБ – 1,1 ГБ",
+    needs: "Американская версия (SCUS-97490), образ ISO без других переводов, 7 ГБ места (для нестандартного образа на Windows 14 ГБ). Два архива на выбор: с английской озвучкой (14 МБ) или с японской, JPvoice (1,1 ГБ). Установщики для Windows и для Linux, есть патч .xdelta. PCSX2",
+    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97490.jpg",
+    tg: "295", tag: "RG" },
   { title: "Star Ocean: First Departure R", platform: "Switch", status: "ready", version: "1.4.3", date: "2026-12-30", size: "19,6 МБ",
     needs: "Американская версия (0100EBF00E702000) в NSP и prod.keys, 6 ГБ места. Собирает русский NSP (обновление 1.0.1 уже внутри) или ставит мод на игру 1.0.1. Установщики для Windows и для Linux, Steam Deck. Ryujinx, Eden, yuzu или Switch с Atmosphère (русский NSP на консоли не проверялся)",
     coverUrl: "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_StarOceanFirstDepartureR_image500w.jpg",
@@ -90,10 +94,6 @@ window.GAMES = [
     needs: "Американская версия (SLUS-01140), образ .cue/.bin, .img/.ccd, .mdf/.mds, .chd или .ecm (не .iso и не .pbp), ~700 МБ места. Установщики для Windows и для Linux, Steam Deck, macOS. DuckStation, ePSXe и др.",
     coverUrl: "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLUS-01140.jpg",
     tg: "169", tag: "MML2" },
-  { title: "Rogue Galaxy", platform: "PS2", status: "soon", text: "done", version: "1.0", date: "2026-12-25",
-    needs: "Американская версия (SCUS-97490), образ ISO, Windows, ~7 ГБ места. PCSX2",
-    coverUrl: "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97490.jpg",
-    tg: "" },
   { title: "Growlanser: Wayfarer of Time", platform: "PSP", status: "soon", text: "done", version: "1.2", date: "2026-12-24",
     needs: "Американская версия (ULUS-10593), образ ISO или CSO, Windows 10/11, ~1,2 ГБ места (для CSO 2,4 ГБ). PPSSPP или PSP с CFW",
     coverUrl: "https://raw.githubusercontent.com/dipubadatya/psp-covers-hd/main/covers/Growlanser%20-%20Wayfarer%20of%20Time%20(USA).jpg",
